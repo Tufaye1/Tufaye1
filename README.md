@@ -1,21 +1,25 @@
-# 💫 About Me:
-🔭 I’m currently working with Potato Digital <br>👯 I’m looking to collaborate on python automation and data modeling projects<br>🤝 I’m looking for help with understanding python deeply<br>🌱 I’m currently learning SQL and Advance Python usage <br>💬 Ask me about no code tool and automation like N8N, <br>⚡ Fun fact i am a Business undergraduate student with interest in tech and cool programming staff and i made 5 Automations tools for me using N8N.
+# Hi, I’m Tufayel Hossain 👋
 
+**AdOps & Growth at Roigen (Eskimi Group)** · Dhaka, Bangladesh  
+[Personal website](https://tufayelhossain.com/) · [LinkedIn](https://www.linkedin.com/in/tufayel-hossain/)
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](www.facebook.com/skmdtufayelhossain/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/tufayelhossainn/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tufayel-hossain/) 
+I help advertisers set up tracking and launch campaigns. I use Power BI to monitor results across **100+ campaigns**, and I build tools that help marketers catch tracking errors before they reach a client report.
 
-# 💻 Tech Stack:
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ! ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tufaye1&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Tufaye1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tufaye1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+While troubleshooting conversion tracking, I found a Google Tag account mismatch and a missing Conversion Linker. I now check for both before sharing results with clients. That’s the kind of troubleshooting I want marketers to be able to do on their own.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## What I’m building
 
----
-[![](https://visitcount.itsvg.in/api?id=Tufaye1&icon=10&color=9)](https://visitcount.itsvg.in)
+| Project | What it does |
+| --- | --- |
+| **Tracking Audit Tool** | Checks a URL for problems with ad pixels, tags, and analytics setup. |
+| **[Marketing automation with n8n](https://github.com/Tufaye1/marketing-ops-automation-n8n)** | Combines campaign data from multiple platforms into a weekly performance summary. |
+| **Media Plan Generator** | Turns channel benchmarks and Meta Ad Library data into media plans and proposal decks. |
+| **[Jarvis AI OS](https://github.com/Tufaye1/Jarvis_Ai_OS)** | Searches my Obsidian notes, remembers conversations, and helps me plan tasks. |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->l
+## A little more about me
+
+I’m a business undergraduate at **Army Institute of Business Administration**, studying finance and human resource management. Previously, I worked as a **Media Analyst Associate at Potato.Digital**, where I built Power BI dashboards for campaign reporting.
+
+I build with **Python, TypeScript, Next.js, Supabase, and n8n**. I’d love to collaborate on marketing automation, attribution, or data modeling.
+
+[Portfolio](https://tufayelhossain.com/) · [LinkedIn](https://www.linkedin.com/in/tufayel-hossain/) · [Instagram](https://www.instagram.com/tufayelhossainn/) · [Facebook](https://www.facebook.com/skmdtufayelhossain/)
